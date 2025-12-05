@@ -1,0 +1,13 @@
+=== ELG 经济漏洞切片报告 ===
+检测项目: elg_full.gexf
+Source节点数: 2 | Sink节点数: 4
+发现潜在攻击路径: 1
+==================================================
+
+Slice #1:
+  [入口] Source: AuthorizedExecutor.setPermissions
+  [出口] Sink:   AuthorizedExecutor.execute
+  [路径推演]:
+      AuthorizedExecutor.setPermissions --[write]--> AuthorizedExecutor.permissions
+      AuthorizedExecutor.permissions --[read]--> AuthorizedExecutor.execute
+----------------------------------------

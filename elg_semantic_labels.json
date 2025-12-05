@@ -1,0 +1,570 @@
+{
+  "DamnValuableNFT": {
+    "semantic_tags": [
+      "Governance"
+    ],
+    "functions": [
+      {
+        "name": "_setRoles",
+        "type": "Normal",
+        "reason": "内部角色管理函数，无外部资产操作"
+      },
+      {
+        "name": "_updateRoles",
+        "type": "Normal",
+        "reason": "内部角色管理函数，无外部资产操作"
+      },
+      {
+        "name": "_grantRoles",
+        "type": "Normal",
+        "reason": "内部角色管理函数，无外部资产操作"
+      },
+      {
+        "name": "_removeRoles",
+        "type": "Normal",
+        "reason": "内部角色管理函数，无外部资产操作"
+      },
+      {
+        "name": "_checkRoles",
+        "type": "Normal",
+        "reason": "内部角色检查函数，无外部资产操作"
+      },
+      {
+        "name": "_checkOwnerOrRoles",
+        "type": "Normal",
+        "reason": "内部权限检查函数，无外部资产操作"
+      },
+      {
+        "name": "_checkRolesOrOwner",
+        "type": "Normal",
+        "reason": "内部权限检查函数，无外部资产操作"
+      },
+      {
+        "name": "_rolesFromOrdinals",
+        "type": "Normal",
+        "reason": "内部角色转换函数，无外部资产操作"
+      },
+      {
+        "name": "_ordinalsFromRoles",
+        "type": "Normal",
+        "reason": "内部角色转换函数，无外部资产操作"
+      },
+      {
+        "name": "grantRoles",
+        "type": "Source",
+        "reason": "特权操作函数，仅所有者可调用，修改角色权限"
+      },
+      {
+        "name": "revokeRoles",
+        "type": "Source",
+        "reason": "特权操作函数，仅所有者可调用，修改角色权限"
+      },
+      {
+        "name": "renounceRoles",
+        "type": "Normal",
+        "reason": "角色放弃函数，无外部资产操作"
+      },
+      {
+        "name": "rolesOf",
+        "type": "Normal",
+        "reason": "只读函数，查询角色信息"
+      },
+      {
+        "name": "hasAnyRole",
+        "type": "Normal",
+        "reason": "只读函数，检查角色权限"
+      },
+      {
+        "name": "hasAllRoles",
+        "type": "Normal",
+        "reason": "只读函数，检查角色权限"
+      },
+      {
+        "name": "_guardInitializeOwner",
+        "type": "Normal",
+        "reason": "内部所有者初始化保护函数"
+      },
+      {
+        "name": "_initializeOwner",
+        "type": "Sink",
+        "reason": "修改关键状态变量 _OWNER_SLOT"
+      },
+      {
+        "name": "_setOwner",
+        "type": "Normal",
+        "reason": "内部所有者设置函数，无状态写入"
+      },
+      {
+        "name": "_checkOwner",
+        "type": "Normal",
+        "reason": "内部所有者检查函数"
+      },
+      {
+        "name": "_ownershipHandoverValidFor",
+        "type": "Normal",
+        "reason": "内部所有权转移验证函数"
+      },
+      {
+        "name": "transferOwnership",
+        "type": "Source",
+        "reason": "特权操作函数，仅所有者可调用，转移所有权"
+      },
+      {
+        "name": "renounceOwnership",
+        "type": "Source",
+        "reason": "特权操作函数，仅所有者可调用，放弃所有权"
+      },
+      {
+        "name": "requestOwnershipHandover",
+        "type": "Normal",
+        "reason": "所有权转移请求函数，无特权操作"
+      },
+      {
+        "name": "cancelOwnershipHandover",
+        "type": "Normal",
+        "reason": "所有权转移取消函数，无特权操作"
+      },
+      {
+        "name": "completeOwnershipHandover",
+        "type": "Source",
+        "reason": "特权操作函数，仅所有者可调用，完成所有权转移"
+      },
+      {
+        "name": "owner",
+        "type": "Normal",
+        "reason": "只读函数，查询所有者地址"
+      },
+      {
+        "name": "ownershipHandoverExpiresAt",
+        "type": "Normal",
+        "reason": "只读函数，查询所有权转移过期时间"
+      },
+      {
+        "name": "burn",
+        "type": "Normal",
+        "reason": "NFT销毁函数，但代码片段未显示状态写入"
+      },
+      {
+        "name": "supportsInterface",
+        "type": "Normal",
+        "reason": "只读函数，检查接口支持"
+      },
+      {
+        "name": "balanceOf",
+        "type": "Normal",
+        "reason": "只读函数，查询余额"
+      },
+      {
+        "name": "ownerOf",
+        "type": "Normal",
+        "reason": "只读函数，查询NFT所有者"
+      },
+      {
+        "name": "name",
+        "type": "Normal",
+        "reason": "只读函数，返回代币名称"
+      },
+      {
+        "name": "symbol",
+        "type": "Normal",
+        "reason": "只读函数，返回代币符号"
+      },
+      {
+        "name": "tokenURI",
+        "type": "Normal",
+        "reason": "只读函数，返回代币URI，包含外部库调用但无资产风险"
+      },
+      {
+        "name": "_baseURI",
+        "type": "Normal",
+        "reason": "内部函数，返回基础URI"
+      },
+      {
+        "name": "approve",
+        "type": "Normal",
+        "reason": "NFT授权函数，但代码片段未显示状态写入"
+      },
+      {
+        "name": "getApproved",
+        "type": "Normal",
+        "reason": "只读函数，查询授权地址"
+      },
+      {
+        "name": "setApprovalForAll",
+        "type": "Normal",
+        "reason": "设置全局授权函数，但代码片段未显示状态写入"
+      },
+      {
+        "name": "isApprovedForAll",
+        "type": "Normal",
+        "reason": "只读函数，检查全局授权状态"
+      },
+      {
+        "name": "transferFrom",
+        "type": "Source",
+        "reason": "引入外部资产操作，转移NFT所有权"
+      },
+      {
+        "name": "safeTransferFrom",
+        "type": "Source",
+        "reason": "引入外部资产操作，安全转移NFT"
+      },
+      {
+        "name": "safeTransferFrom",
+        "type": "Source",
+        "reason": "引入外部资产操作，包含外部回调检查"
+      },
+      {
+        "name": "_ownerOf",
+        "type": "Normal",
+        "reason": "内部函数，查询NFT所有者"
+      },
+      {
+        "name": "_getApproved",
+        "type": "Normal",
+        "reason": "内部函数，查询授权状态"
+      },
+      {
+        "name": "_isAuthorized",
+        "type": "Normal",
+        "reason": "内部函数，检查授权"
+      },
+      {
+        "name": "_checkAuthorized",
+        "type": "Normal",
+        "reason": "内部函数，验证授权"
+      },
+      {
+        "name": "_increaseBalance",
+        "type": "Sink",
+        "reason": "修改关键状态变量 _balances"
+      },
+      {
+        "name": "_update",
+        "type": "Sink",
+        "reason": "修改关键状态变量 _balances 和 _owners"
+      },
+      {
+        "name": "_mint",
+        "type": "Normal",
+        "reason": "内部铸造函数，但代码片段未显示状态写入"
+      },
+      {
+        "name": "_safeMint",
+        "type": "Normal",
+        "reason": "内部安全铸造函数，无外部调用"
+      },
+      {
+        "name": "_safeMint",
+        "type": "Normal",
+        "reason": "内部安全铸造函数，包含外部回调但无资产风险"
+      }
+    ]
+  },
+  "DamnValuableStaking": {
+    "semantic_tags": [
+      "Staking",
+      "RewardDistribution"
+    ],
+    "functions": [
+      {
+        "name": "approve",
+        "type": "Normal",
+        "reason": "仅修改授权状态，不涉及外部资产流入流出"
+      },
+      {
+        "name": "transfer",
+        "type": "Normal",
+        "reason": "仅修改余额状态，不涉及外部资产流入流出"
+      },
+      {
+        "name": "transferFrom",
+        "type": "Normal",
+        "reason": "仅修改授权和余额状态，不涉及外部资产流入流出"
+      },
+      {
+        "name": "permit",
+        "type": "Normal",
+        "reason": "仅修改授权和非ce状态，不涉及外部资产流入流出"
+      },
+      {
+        "name": "DOMAIN_SEPARATOR",
+        "type": "Normal",
+        "reason": "只读函数，无状态修改"
+      },
+      {
+        "name": "computeDomainSeparator",
+        "type": "Normal",
+        "reason": "只读函数，无状态修改"
+      },
+      {
+        "name": "_mint",
+        "type": "Sink",
+        "reason": "修改balanceOf和totalSupply，增加代币供应量"
+      },
+      {
+        "name": "_burn",
+        "type": "Sink",
+        "reason": "修改balanceOf和totalSupply，减少代币供应量"
+      },
+      {
+        "name": "_updateReward",
+        "type": "Sink",
+        "reason": "修改关键金融状态变量：_rewardPerToken、lastUpdate、rewards、stakerRewardPerToken"
+      },
+      {
+        "name": "stake",
+        "type": "Source",
+        "reason": "调用transferFrom从用户转移代币，引入外部资产"
+      },
+      {
+        "name": "transfer",
+        "type": "Normal",
+        "reason": "无状态修改和外部调用"
+      },
+      {
+        "name": "transferFrom",
+        "type": "Normal",
+        "reason": "无状态修改和外部调用"
+      },
+      {
+        "name": "withdraw",
+        "type": "Sink",
+        "reason": "调用transfer向用户转移代币，流出资产"
+      },
+      {
+        "name": "claim",
+        "type": "Sink",
+        "reason": "修改rewards状态并调用transfer向用户转移奖励代币，流出资产"
+      },
+      {
+        "name": "rewardsPerToken",
+        "type": "Normal",
+        "reason": "只读函数，无状态修改"
+      },
+      {
+        "name": "earned",
+        "type": "Normal",
+        "reason": "只读函数，无状态修改"
+      }
+    ]
+  },
+  "DamnValuableToken": {
+    "semantic_tags": [
+      "ERC20Token",
+      "PermitFunctionality"
+    ],
+    "functions": [
+      {
+        "name": "approve",
+        "type": "Normal",
+        "reason": "设置授权额度，不直接处理资产转移"
+      },
+      {
+        "name": "transfer",
+        "type": "Sink",
+        "reason": "直接修改balanceOf状态，执行资产转移"
+      },
+      {
+        "name": "transferFrom",
+        "type": "Sink",
+        "reason": "修改allowance和balanceOf状态，执行授权资产转移"
+      },
+      {
+        "name": "permit",
+        "type": "Source",
+        "reason": "通过签名授权外部操作，引入不可信数据"
+      },
+      {
+        "name": "DOMAIN_SEPARATOR",
+        "type": "Normal",
+        "reason": "只读函数，不修改状态"
+      },
+      {
+        "name": "computeDomainSeparator",
+        "type": "Normal",
+        "reason": "只读函数，不修改状态"
+      },
+      {
+        "name": "_mint",
+        "type": "Source",
+        "reason": "特权操作，创建新代币，修改balanceOf和totalSupply"
+      },
+      {
+        "name": "_burn",
+        "type": "Sink",
+        "reason": "销毁代币，修改balanceOf和totalSupply关键金融状态"
+      }
+    ]
+  },
+  "DamnValuableVotes": {
+    "semantic_tags": [
+      "Governance"
+    ],
+    "functions": [
+      {
+        "name": "_maxSupply",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "_update",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "_getVotingUnits",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "numCheckpoints",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "checkpoints",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "clock",
+        "type": "Normal",
+        "reason": "仅调用库函数获取区块号"
+      },
+      {
+        "name": "CLOCK_MODE",
+        "type": "Normal",
+        "reason": "仅调用库函数获取区块号"
+      },
+      {
+        "name": "_validateTimepoint",
+        "type": "Normal",
+        "reason": "仅调用库函数进行类型转换"
+      },
+      {
+        "name": "getVotes",
+        "type": "Normal",
+        "reason": "仅调用库函数查询检查点"
+      },
+      {
+        "name": "getPastVotes",
+        "type": "Normal",
+        "reason": "仅调用库函数查询历史检查点"
+      },
+      {
+        "name": "getPastTotalSupply",
+        "type": "Normal",
+        "reason": "仅调用库函数查询历史总供应量"
+      },
+      {
+        "name": "_getTotalSupply",
+        "type": "Normal",
+        "reason": "仅调用库函数查询检查点"
+      },
+      {
+        "name": "delegates",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "delegate",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "delegateBySig",
+        "type": "Source",
+        "reason": "调用ECDSA.recover进行签名验证，引入外部数据"
+      },
+      {
+        "name": "_delegate",
+        "type": "Sink",
+        "reason": "修改_delegatee状态变量"
+      },
+      {
+        "name": "_transferVotingUnits",
+        "type": "Normal",
+        "reason": "仅调用库函数进行类型转换"
+      },
+      {
+        "name": "_moveDelegateVotes",
+        "type": "Normal",
+        "reason": "仅调用库函数进行类型转换"
+      },
+      {
+        "name": "_numCheckpoints",
+        "type": "Normal",
+        "reason": "仅调用库函数查询长度和类型转换"
+      },
+      {
+        "name": "_checkpoints",
+        "type": "Normal",
+        "reason": "仅调用库函数查询检查点"
+      },
+      {
+        "name": "_push",
+        "type": "Sink",
+        "reason": "调用库函数修改检查点状态"
+      },
+      {
+        "name": "_add",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "_subtract",
+        "type": "Normal",
+        "reason": "无外部调用或状态写入"
+      },
+      {
+        "name": "_useNonce",
+        "type": "Sink",
+        "reason": "修改_nonces状态变量"
+      }
+    ]
+  },
+  "AuthorizedExecutor": {
+    "semantic_tags": [
+      "Governance",
+      "Executor"
+    ],
+    "functions": [
+      {
+        "name": "_nonReentrantBefore",
+        "type": "Normal",
+        "reason": "仅修改重入锁状态，不涉及资产或金融状态"
+      },
+      {
+        "name": "_nonReentrantAfter",
+        "type": "Normal",
+        "reason": "仅修改重入锁状态，不涉及资产或金融状态"
+      },
+      {
+        "name": "_reentrancyGuardEntered",
+        "type": "Normal",
+        "reason": "只读函数，无状态修改"
+      },
+      {
+        "name": "setPermissions",
+        "type": "Source",
+        "reason": "修改权限状态变量(permissions)，控制执行权限"
+      },
+      {
+        "name": "execute",
+        "type": "Sink",
+        "reason": "执行外部调用，可能转移资产或修改金融状态"
+      },
+      {
+        "name": "_beforeFunctionCall",
+        "type": "Normal",
+        "reason": "无状态修改或外部调用"
+      },
+      {
+        "name": "getActionId",
+        "type": "Normal",
+        "reason": "只读函数，无状态修改"
+      }
+    ]
+  }
+}
